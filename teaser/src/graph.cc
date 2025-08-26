@@ -8,6 +8,9 @@
 
 #include "teaser/graph.h"
 #include "pmc/pmc.h"
+#include <vector>
+
+using std::vector;
 
 vector<int> teaser::MaxCliqueSolver::findMaxClique(teaser::Graph graph) {
 
